@@ -70,10 +70,7 @@ Short description of your project.
 - 🧠 Machine Learning fundamentals
 - ☁️ Deployment & Cloud Technologies
 
-🔥🔥🔥🔥🔥
-50 badges
-20 statistics cards
-100 technology icons
+
 
 ## 🤝 Let's Connect
 
@@ -84,9 +81,4 @@ Short description of your project.
 
 I'm always open to learning, collaborating and building interesting projects.
 
-⭐ Best Project
-⭐ Frontend Project
-⭐ JavaScript Project
-⭐ Full-Stack Project
-⭐ AI Project
-⭐ Unique/Interesting Project
+
