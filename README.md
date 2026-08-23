@@ -44,23 +44,62 @@ AI APIs • Generative AI
 ## 🚀 Featured Projects
 
 ### 🥟 Momo Magic
+
 Modern responsive food ordering website built with HTML, CSS & JavaScript.
 
 **Tech:** HTML • CSS • JavaScript
 
-[🔗 Live Demo] • [📂 View Repository]
+[🔗 Live Demo](YOUR_MOMO_LIVE_LINK) • [📂 View Repository](YOUR_MOMO_REPO_LINK)
 
+---
 
-### 🌐 Project 2
-Short description of your project.
+### 🚇 Metro Ticket Vending App
 
-**Tech:** ...
+A modern web-based metro ticket vending application that allows users to select stations, calculate fares, choose passengers and generate digital metro tickets.
 
+**Tech:** HTML • CSS • JavaScript
 
-### 🤖 Project 3
-Short description of your project.
+[🔗 Live Demo](https://metro-ticket-vending-app.netlify.app/) • [📂 View Repository](https://github.com/himanshu17-learner/metro-ticket-vending-app)
 
-**Tech:** ...
+---
+
+### 💰 Expense Tracker — MERN Stack
+
+A full-stack expense management application with user authentication and personal expense management.
+
+**Tech:** React • Node.js • Express • MongoDB • JWT • Mongoose
+
+[🔗 Live Demo](https://expense-tracker-frontend-a8fx.onrender.com/) • [📂 View Repository](https://github.com/himanshu17-learner/expense-tracker-mern)
+
+---
+
+### 🌤️ Weather App using API
+
+A responsive weather application that fetches weather information using an external API and displays real-time weather data.
+
+**Tech:** HTML • CSS • JavaScript • API
+
+[🔗 Live Demo](https://himanshu17-learner.github.io/Weather-App-Using-API/) • [📂 View Repository](https://github.com/himanshu17-learner/Weather-App-Using-API)
+
+---
+
+### ₿ Cryptocurrency Tracker
+
+A cryptocurrency tracking web application that fetches cryptocurrency information using an external API and displays it dynamically.
+
+**Tech:** HTML • CSS • JavaScript • REST API
+
+[📂 View Repository](https://github.com/himanshu17-learner/Cryptocurrency_usingAPI)
+
+---
+
+### ❌⭕ Tic Tac Toe
+
+A classic Tic Tac Toe game built with JavaScript featuring an interactive and simple user interface.
+
+**Tech:** HTML • CSS • JavaScript
+
+[🔗 Live Demo](https://himanshu17-learner.github.io/Tic_Tac_Toe/) • [📂 View Repository](https://github.com/himanshu17-learner/Tic_Tac_Toe)
 
 ## 📚 Currently Learning
 
