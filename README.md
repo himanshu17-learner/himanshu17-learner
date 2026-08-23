@@ -158,7 +158,7 @@ A classic Tic Tac Toe game built with JavaScript featuring an interactive and si
 [mauryahimanshu551@gmail.com](mailto:mauryahimanshu551@gmail.com)
 
 🌐 **Portfolio:**  
-_Add your portfolio link here_
+[View My Portfolio](https://himanshu17-learner.github.io/Himanshu-Premium-Portfolio/)
 
 ---
 
@@ -166,5 +166,4 @@ _Add your portfolio link here_
 
 If you like my projects, consider giving them a ⭐ on GitHub.
 
-Thanks for visiting my profile! 🚀
 Thanks for visiting my profile! 🚀
