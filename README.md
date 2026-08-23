@@ -49,7 +49,7 @@ Modern responsive food ordering website built with HTML, CSS & JavaScript.
 
 **Tech:** HTML • CSS • JavaScript
 
-[🔗 Live Demo](YOUR_MOMO_LIVE_LINK) • [📂 View Repository](YOUR_MOMO_REPO_LINK)
+[🔗 Live Demo]([YOUR_MOMO_LIVE_LINK](https://momo-magic-cafe.netlify.app/)) • [📂 View Repository]([YOUR_MOMO_REPO_LINK](https://github.com/himanshu17-learner/momo-magic-cafe))
 
 ---
 
