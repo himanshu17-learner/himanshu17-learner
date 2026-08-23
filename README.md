@@ -114,16 +114,14 @@ A classic Tic Tac Toe game built with JavaScript featuring an interactive and si
 
 ---
 
-# 📊 GitHub Stats
+<h2>📊 GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=himanshu17-learner&show_icons=true&theme=tokyonight&hide_border=true" alt="Himanshu's GitHub Stats" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=himanshu17-learner&theme=tokyonight"
+    alt="GitHub Profile Summary"
+  />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshu17-learner&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
 # 📚 Currently Learning
