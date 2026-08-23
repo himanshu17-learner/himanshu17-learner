@@ -45,11 +45,11 @@ AI APIs • Generative AI
 
 ### 🥟 Momo Magic
 
-Modern responsive food ordering website built with HTML, CSS & JavaScript.
+Modern responsive restaurant and food-ordering website built with HTML, CSS & JavaScript.
 
 **Tech:** HTML • CSS • JavaScript
 
-[🔗 Live Demo]((https://momo-magic-cafe.netlify.app/)) • [📂 View Repository]((https://github.com/himanshu17-learner/momo-magic-cafe))
+[🔗 Live Demo](https://momo-magic-cafe.netlify.app/) • [📂 View Repository](https://github.com/himanshu17-learner/momo-magic-cafe)
 
 ---
 
