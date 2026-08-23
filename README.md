@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Himanshu Singh Maurya
 
-### Full-Stack & Frontend Developer | Web Development • AI
+### Full-Stack & Frontend Developer 🚀 | JavaScript • React • Node.js • MongoDB | Exploring AI 🤖
 
 Building modern, scalable & intelligent digital experiences.
 
