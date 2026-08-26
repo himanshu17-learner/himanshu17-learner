@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Himanshu Singh Maurya
 
-### Full-Stack & Frontend Developer 🚀 | JavaScript • React • Node.js • MongoDB | Exploring AI 🤖
+### Full-Stack & Frontend Developer 🚀 | JavaScript • React • Node.js • MongoDB | AI & Web Development 🤖
 
 Building modern, scalable & intelligent digital experiences.
 
@@ -13,10 +13,11 @@ Building modern, scalable & intelligent digital experiences.
 
 ## 👨‍💻 About Me
 
-I'm a developer passionate about building modern web applications and exploring the possibilities of Artificial Intelligence.
+I'm a developer passionate about building modern web applications, full-stack solutions, and exploring the possibilities of Artificial Intelligence.
 
 - 💻 Focused on Frontend & Full-Stack Web Development
-- 🤖 Exploring AI and AI-powered applications
+- 🤖 Building and exploring AI-powered web applications
+- 🧠 Interested in AI-assisted product discovery and recommendation systems
 - 🚀 Building real-world projects
 - 📚 Continuously learning new technologies
 - 🛠️ Interested in clean, scalable and user-friendly solutions
@@ -40,25 +41,50 @@ MongoDB • MySQL
 
 ### 💻 Programming
 
-JavaScript • Python
+JavaScript • TypeScript • Python • C
 
 ### 🔧 Tools
 
 Git • GitHub • VS Code
 
-### 🤖 AI
+### 🤖 AI & Intelligent Applications
 
-AI APIs • Generative AI
+AI-powered Applications • Recommendation Logic • Generative AI Exploration
 
 ---
 
 # 🚀 Featured Projects
 
-## 🥟 Momo Magic
+## 🥟 Momo Magic Cafe — AI Food Ordering Assistant
 
-Modern responsive restaurant and food-ordering website built with HTML, CSS & JavaScript.
+A modern, responsive restaurant and food-ordering website built with HTML, CSS & JavaScript, enhanced with an AI-powered food recommendation assistant.
 
-**Tech:** HTML • CSS • JavaScript
+The assistant allows users to describe their food requirements in natural language.
+
+For example:
+
+> "I need a spicy vegetarian meal for 2 people under ₹300."
+
+The assistant provides personalized recommendations based on:
+
+- 💰 Budget
+- 👥 Number of people
+- 🥦 Veg / Non-veg preference
+- 🌶️ Taste preference
+- 🛒 Recommendation-to-cart integration
+
+### 🤖 AI Features
+
+- 🔎 AI-powered product discovery
+- 💬 Natural-language recommendations
+- 🎯 Personalized food suggestions
+- 💰 Budget-aware recommendations
+- 👥 Group-size based recommendations
+- 🥦 Dietary preference handling
+- 🛒 Add recommended meals directly to cart
+- ⚡ Faster and personalized ordering experience
+
+**Tech:** HTML • CSS • JavaScript • Recommendation Logic
 
 [🔗 Live Demo](https://momo-magic-cafe.netlify.app/) • [📂 View Repository](https://github.com/himanshu17-learner/momo-magic-cafe)
 
@@ -122,6 +148,7 @@ A classic Tic Tac Toe game built with JavaScript featuring an interactive and si
     alt="GitHub Profile Summary"
   />
 </p>
+
 ---
 
 # 📚 Currently Learning
@@ -131,6 +158,7 @@ A classic Tic Tac Toe game built with JavaScript featuring an interactive and si
 - 🤖 Artificial Intelligence
 - 🧠 Machine Learning Fundamentals
 - ☁️ Deployment & Cloud Technologies
+- 🧩 Building AI-powered web experiences
 
 ---
 
@@ -141,6 +169,7 @@ A classic Tic Tac Toe game built with JavaScript featuring an interactive and si
 - 💡 Solve real-world problems through technology
 - 🌍 Contribute to open-source projects
 - 📈 Continuously improve development skills
+- 🛒 Build intelligent commerce and recommendation experiences
 
 ---
 
